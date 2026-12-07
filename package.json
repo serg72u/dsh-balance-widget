@@ -1,0 +1,42 @@
+{
+  "name": "dsh-balance-widget",
+  "version": "0.1.0",
+  "description": "DeepSeek account balance in the DSH sidebar — остаток средств аккаунта DeepSeek в левой панели DSH",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib"
+  ],
+  "keywords": [
+    "dsh",
+    "deepseek",
+    "balance",
+    "widget",
+    "plugin",
+    "cordis"
+  ],
+  "license": "MIT",
+  "author": "Sergey Utkin",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/serg72u/dsh-balance-widget.git"
+  },
+  "homepage": "https://github.com/serg72u/dsh-balance-widget#readme",
+  "bugs": {
+    "url": "https://github.com/serg72u/dsh-balance-widget/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  }
+}
